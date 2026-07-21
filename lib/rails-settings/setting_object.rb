@@ -13,7 +13,7 @@ module RailsSettings
       end
     end
 
-    serialize :value, Hash
+    serialize :value, coder: YAML, type: Hash
 
     attr_accessor :scope
 
